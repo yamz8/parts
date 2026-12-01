@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Parts
+Comment=Plan upgrades on a 3D model of this computer
+Name[da]=Dele
+Comment[da]=Planlæg opgraderinger på en 3D-model af denne computer
+Exec=parts %f
+Icon=parts
+Terminal=false
+Categories=Utility;
+StartupWMClass=parts
